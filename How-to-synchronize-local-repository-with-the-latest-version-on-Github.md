@@ -13,6 +13,6 @@ Whether you are using Github desktop or git, if you ever come across situations 
 3. Run the following command: `git reset --hard HEAD`
 4. Now, you will have the latest files downloaded from your branch on Github. All the old files are overwritten.
 
-# Reference: Screen capture of the above steps with Mac Terminal
+# Reference: Screen capture of the above steps with Linux Terminal
 * Sample repository name: FreeCodeCampHongKong.github.io
 ![](https://s26.postimg.org/tl8kqt9ux/Screenshot_from_2017-09-15_15-44-20.png)
