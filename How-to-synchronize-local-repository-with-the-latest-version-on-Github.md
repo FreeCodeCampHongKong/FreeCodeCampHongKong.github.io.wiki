@@ -15,5 +15,4 @@ Whether you are using Github desktop or git, if you ever come across situations 
 
 # Reference: Screen capture of the above steps with Mac Terminal
 * Sample repository name: FreeCodeCampHongKong.github.io
-* Sample branch name: issue-17-andrealaw
-![](http://andrealaw.me/wp-content/uploads/Screen-Shot-2017-09-15-at-2.41.38-PM-2.png)
+![](https://s26.postimg.org/tl8kqt9ux/Screenshot_from_2017-09-15_15-44-20.png)
