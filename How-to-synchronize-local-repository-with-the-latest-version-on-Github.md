@@ -1,8 +1,8 @@
-Warning: Keep a local copy of your current version or commit it to your personal repository as this method will overwrite all files in your local repository.
+Warning: Keep a local copy of your current version or commit it to your personal repository as **this method will overwrite all files in your local repository**.
 
 ***
 
-Whether you are using Github desktop or git, if you ever come across situations where you cannot fetch the origin as the master branch files were updated, here is a simple method you can use if you simply want to get the latest files from any branch in your Github repository without saving your local changes.
+Whether you are using Github desktop or git, if you ever come across situations where you cannot fetch the origin as the files were updated (e.g., you are working on `your-branch-1` and `origin/your-branch-1` has been changed), here is a simple method you can use if you simply want to get the latest files from any branch in your Github repository without saving your local changes.
 
 # Sample error message with git checkout on Mac Terminal
 ![](http://andrealaw.me/wp-content/uploads/Screen-Shot-2017-09-15-at-2.41.38-PM.png)
